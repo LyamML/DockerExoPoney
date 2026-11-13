@@ -42,6 +42,11 @@ with app.app_context():
 def accueil():
     return "Bienvenue sur le serveur My Little Pony"
 
+@app.route("/ponies", methods=["GET"])
+def list_ponies():
+    ponies = Pony.query.all()
+    return jsonify( ponies = [p.to_dict() for p in ponies] )
+
 @app.route("/ponies", methods=["POST"])
 def create_pony():
     """
