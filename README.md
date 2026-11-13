@@ -3,7 +3,7 @@
 Vous disposez au sein de ce dépôt, dans un dossier `src` un projet réalisé en python.
 Il est attendu à ce que vous parveniez à le conteneuriser via Docker. 
 
-## Exercice sur un Dockerfile
+## Livrable 1 : Exercice sur un Dockerfile
 Implémentez le Dockerfile associé au besoin suivant. Vous devez respecter les bonnes pratiques de conception.
 
 Votre Dockerfile devra obligatoirement contenir les éléments suivants :
@@ -20,7 +20,7 @@ Votre Dockerfile devra obligatoirement contenir les éléments suivants :
 ### BONUS : Envoyez votre projet sur Docker Hub. 
 Faites le nécessaire afin que votre image générée soit téléchargeable directement via le docker hub ( docker push ) avec le tag v1.
 
-## Exercice sur Docker compose
+## Livrable 2 : Exercice sur Docker compose
 Implémentez un fichier compose.yml.
 Ce dernier doit : 
 
@@ -33,8 +33,13 @@ Ce dernier doit :
 - Le port de votre application python doit être redirigé vers le port 80
 - Assurez-vous de configurer correctement les différents services afin de pouvoir réaliser les sauvegardes appropriées.
 
+## Livrable 3 : Exercice sur Docker swarm
+
+Vous souhaitez mettre en place le service python via du Docker Swarm. En fonction des services fournis par l'établissement scolaire, vous devez pouvoir activer des machines hôtes. 
+Mettez en place le service afin que le service python soit en cluster via docker swarm.
+
 ## Livrez votre dépôt à votre formateur. 
-Le livrable fourni doit : 
+Les livrables fournis doivent : 
 - respecter les bonnes pratiques de docker
 - contenir aucun fichier superflu
 
