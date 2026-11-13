@@ -43,4 +43,6 @@ Les livrables fournis doivent :
 - respecter les bonnes pratiques de docker
 - contenir aucun fichier superflu
 
+Chaque livrable doit être accompagné de la commande en ligne permettant de lancer le(s) conteneurs correspondant au livrable demandé. 
+
 Ce livrable peut être réalisé par le biais d'un lien vers un dépôt git, ou simplement un fichier zip contenant les fichiers nécessaires. 
