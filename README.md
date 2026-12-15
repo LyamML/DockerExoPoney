@@ -14,7 +14,7 @@ Votre Dockerfile devra obligatoirement contenir les éléments suivants :
 - Copier le code source de l'application. ( présent dans le dossier src)
 - Définir la commande de démarrage du conteneur ( python main.py ).
 
-Si votre image fonctionne correctement, elle aura démarré un serveur web sur le port 5000.
+Si votre image fonctionne correctement, elle aura démarré un serveur web sur le port 5000. Un exemple des variables d'environnement requis pour le projet est disponible au sein du fichier `.env`.
 
 ### BONUS : Envoyez votre projet sur Docker Hub. 
 Faites le nécessaire afin que votre image générée soit téléchargeable directement via le docker hub ( docker push ) avec le tag v1.
