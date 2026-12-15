@@ -1,1 +1,58 @@
-# Your code here
+name: poney-python
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    container_name: poney-app
+    ports:
+      - "80:5000"
+    environment:
+      DB_USER: application_user
+      DB_PASS: application_secret
+      DB_NAME: application_database
+      DB_HOST: database
+    networks:
+      - app-network
+    depends_on:
+      database:
+        condition: service_healthy
+
+  database:
+    image: mariadb:lts-ubi10
+    container_name: poney-mariadb
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: application_secret
+      MARIADB_DATABASE: application_database
+      MARIADB_USER: application_user
+      MARIADB_PASSWORD: application_secret
+    volumes:
+      - db_data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+    networks:
+      - app-network
+    healthcheck:
+        test: ["CMD", "mysqladmin" ,"ping", "-h", "localhost"]
+        timeout: 20s
+        retries: 10
+
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    container_name: uptime-kuma
+    restart: unless-stopped
+    ports:
+      - "8080:3001"
+    networks:
+      - app-network
+    volumes:
+      - uptime-kuma-data:/app/data
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  db_data:
+  uptime-kuma-data:
