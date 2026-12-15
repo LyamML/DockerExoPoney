@@ -35,7 +35,7 @@ Ce dernier doit :
 ## Livrable 3 : Exercice sur Docker swarm
 
 Vous souhaitez mettre en place le service python via du Docker Swarm. En fonction des services fournis par l'établissement scolaire, vous devez pouvoir activer des machines hôtes. 
-Mettez en place le service afin que le service python soit en cluster via docker swarm.
+Mettez en place le service afin que le service python soit en cluster via docker swarm. Si vous ne bénéficiez pas des services de l'établissement scolaire, vous pouvez implémenter ce fonctionnement par le biais d'un [docker in docker](https://hub.docker.com/_/docker).
 
 ## Livrez votre dépôt à votre formateur. 
 Les livrables fournis doivent : 
