@@ -10,12 +10,11 @@ Votre Dockerfile devra obligatoirement contenir les éléments suivants :
 
 - Choisir une image de base adaptée à Python 3.12.
 - Définir un répertoire de travail dans le conteneur.
-- Copier le fichier requirements.txt.
 - Installer les dépendances Python ( pip install -r requirements.txt)
 - Copier le code source de l'application. ( présent dans le dossier src)
-- Déclarer le port d'écoute de l'application (5000).
 - Définir la commande de démarrage du conteneur ( python main.py ).
 
+Si votre image fonctionne correctement, elle aura démarré un serveur web sur le port 5000.
 
 ### BONUS : Envoyez votre projet sur Docker Hub. 
 Faites le nécessaire afin que votre image générée soit téléchargeable directement via le docker hub ( docker push ) avec le tag v1.
@@ -40,7 +39,7 @@ Mettez en place le service afin que le service python soit en cluster via docker
 
 ## Livrez votre dépôt à votre formateur. 
 Les livrables fournis doivent : 
-- respecter les bonnes pratiques de docker
+- respecter les bonnes pratiques de docker ( expose des ports, compte utilisateur, multi staging etc..)
 - contenir aucun fichier superflu
 
 Chaque livrable doit être accompagné de la commande en ligne permettant de lancer le(s) conteneurs correspondant au livrable demandé. 
